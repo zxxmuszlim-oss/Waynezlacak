@@ -1,0 +1,2 @@
+# Waynezlacak
+Lacaklokasi
